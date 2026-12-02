@@ -1,4 +1,4 @@
-# Character roster — 73 profiles
+# Character roster — 72 profiles
 
 ## manhattan/gym
 
@@ -100,7 +100,6 @@
 
 - [palkia](characters/manhattan/creator-collective/palkia/)
 - [akumaskywalker](characters/manhattan/creator-collective/akumaskywalker/)
-- [juniper](characters/manhattan/creator-collective/juniper/)
 
 ## pelagia/foreign-council
 

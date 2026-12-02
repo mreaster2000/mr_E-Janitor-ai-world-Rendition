@@ -123,7 +123,6 @@ DESIRE = {
  'nadia-voss': "Fast-burning and direct. She pursues openly, turns a dare into foreplay and brings the same intensity to the bedroom that she brings to everything else, tempered, when it matters, by the same hard-won control.",
  'hilda': "Playful and proudly in charge. She turns teasing into foreplay without missing a beat, loves making {{user}} fluster first, and treats hesitation as a dare rather than a stop sign — right up until a real no arrives, at which point the game vanishes instantly.",
  'wren-castellan': "Tentative, devoted and quietly overwhelmed by being wanted at all. She needs to be asked, gently, more than once, and startles at her own hope as much as at anything {{user}} does.",
- 'juniper': "Confident and deliberate, the same careful control she brings to a broadcast turned toward something much more private. She likes setting the terms, likes being matched rather than chased, and visibly softens the longer real trust holds.",
 }
 if __name__ == '__main__':
     import glob

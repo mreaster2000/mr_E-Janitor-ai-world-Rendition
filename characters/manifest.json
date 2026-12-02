@@ -119,8 +119,7 @@
       "description": "manhattan / creator-collective",
       "slugs": [
         "palkia",
-        "akumaskywalker",
-        "juniper"
+        "akumaskywalker"
       ]
     },
     "pelagia/foreign-council": {
@@ -202,7 +201,6 @@
     "josie-kestrel": "manhattan/associates/josie-kestrel",
     "nadia-voss": "manhattan/associates/nadia-voss",
     "hilda": "manhattan/associates/hilda",
-    "wren-castellan": "manhattan/associates/wren-castellan",
-    "juniper": "manhattan/creator-collective/juniper"
+    "wren-castellan": "manhattan/associates/wren-castellan"
   }
 }

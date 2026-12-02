@@ -224,7 +224,6 @@ THREAD_KEYWORDS = {
     ('nadia-voss', 'The Truce at the Door'): ["truce", "truce at the door"],
     ('hilda', 'The Uncollected Bet'): ["uncollected bet", "the bet", "climb"],
     ('wren-castellan', 'The Cold Spot'): ["cold spot", "the cold spot"],
-    ('juniper', 'The Missing Surname'): ["surname", "last name", "missing surname"],
     ('sukisekine', 'When the Music Stops'): ["when the music stops"],
     ('dixie', 'The Dinner She Might Skip'): ["dinner she might skip", "skip dinner", "skipping dinner"],
     ('batu', 'The Yard Bed'): ["yard bed", "sleep outside"],

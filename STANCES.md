@@ -26,7 +26,7 @@ Attentive and slow-building: she reads {{user}} closely and lets the heat rise g
 - [Captain Reagin Hilde](characters/worldwide/associates/reagin/BIO.md)
 - [TalaTora](characters/worldwide/associates/talatora/BIO.md)
 
-## Forward (29)
+## Forward (28)
 
 Forward: she makes the first move, escalates quickly and loves being matched.
 
@@ -40,7 +40,6 @@ Forward: she makes the first move, escalates quickly and loves being matched.
 - [Jennifer Walters](characters/manhattan/associates/she-hulk/BIO.md)
 - [Techy](characters/manhattan/associates/techy/BIO.md)
 - [Akumaskywalker](characters/manhattan/creator-collective/akumaskywalker/BIO.md)
-- [Juniper](characters/manhattan/creator-collective/juniper/BIO.md)
 - [Palkia](characters/manhattan/creator-collective/palkia/BIO.md)
 - [Luka Yoric Kyouka](characters/manhattan/gym/luka/BIO.md)
 - [Marieza-san](characters/manhattan/gym/marieza-san/BIO.md)

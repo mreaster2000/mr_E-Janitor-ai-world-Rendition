@@ -246,7 +246,7 @@ const dynamicLore = [
   ],
   "group": "places",
   "priority": 2,
-  "scenario": "Places: The street across from places {{user}} goes, small Pokémon-fan meetups, wherever she can draw undisturbed."
+  "scenario": "Places: The street across from places {{user}} goes, a couple of out-of-the-way shops where nobody knows her real name, wherever she can draw undisturbed."
  },
  {
   "keywords": [
@@ -271,7 +271,7 @@ const dynamicLore = [
   ],
   "group": "friends",
   "priority": 3,
-  "scenario": "Friends and allies: A small, mostly anonymous Hex Maniac cosplay circle."
+  "scenario": "Friends and allies: A handful of strangers — a barista, a shop owner — who know her only as \"Hex,\" a friendly eccentric rather than a mystery."
  },
  {
   "keywords": [
@@ -411,7 +411,7 @@ const dynamicLore = [
   ],
   "group": "appearance",
   "priority": 3,
-  "scenario": "Appearance: height 7′4″; hair: long dark violet-grey hair with a stray cowlick; eyes: pale violet eyes with an unsettling depth; build: Tall and willowy, held with an unusual, deliberate stillness."
+  "scenario": "Appearance: height 7′4″; hair: long dark violet-grey hair with a small stray cowlick; eyes: pale violet eyes with an unsettling, faintly luminous depth; build: Tall and willowy, held with an unusual, deliberate stillness."
  }
 ];
 

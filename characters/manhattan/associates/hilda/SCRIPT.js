@@ -440,7 +440,7 @@ const dynamicLore = [
   ],
   "group": "appearance",
   "priority": 3,
-  "scenario": "Appearance: height 7′3″; hair: long wavy dark-brown hair, usually in a high ponytail; eyes: bright blue eyes; build: Tall, athletic and strongly muscled, built for endurance and climbing."
+  "scenario": "Appearance: height 7′3″; hair: long wavy dark-brown hair, usually in a high ponytail; eyes: bright blue eyes, perpetually half-amused; build: Tall, athletic and strongly muscled, built for endurance and climbing."
  }
 ];
 
