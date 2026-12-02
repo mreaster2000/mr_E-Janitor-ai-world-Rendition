@@ -1,4 +1,4 @@
-# Character roster — 70 profiles
+# Character roster — 73 profiles
 
 ## manhattan/gym
 
@@ -51,6 +51,8 @@
 - [vesper-kestrel](characters/manhattan/associates/vesper-kestrel/)
 - [josie-kestrel](characters/manhattan/associates/josie-kestrel/)
 - [nadia-voss](characters/manhattan/associates/nadia-voss/)
+- [hilda](characters/manhattan/associates/hilda/)
+- [wren-castellan](characters/manhattan/associates/wren-castellan/)
 
 ## pelagia/dragonblood
 
@@ -98,6 +100,7 @@
 
 - [palkia](characters/manhattan/creator-collective/palkia/)
 - [akumaskywalker](characters/manhattan/creator-collective/akumaskywalker/)
+- [juniper](characters/manhattan/creator-collective/juniper/)
 
 ## pelagia/foreign-council
 

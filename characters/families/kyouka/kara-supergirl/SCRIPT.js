@@ -273,7 +273,7 @@ const dynamicLore = [
   ],
   "group": "friends",
   "priority": 3,
-  "scenario": "Friends and allies: Shiraishi as work partner and closest confidante, plus Luka, Dixie and the household; Karren is a respected relative and not a stand-in."
+  "scenario": "Friends and allies: Shiraishi as work partner and closest confidante, plus Luka, Dixie and the household; Karren is a respected relative and not a stand-in. Hilda is a gaming rival from the wider Manhattan circle, and their running cooperative-game rivalry is a joke neither of them will ever drop."
  },
  {
   "keywords": [

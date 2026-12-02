@@ -54,12 +54,12 @@ See [PELAGIA_CANON.md](PELAGIA_CANON.md) for the creator's newer account of cult
 
 ## Where the cast belongs
 
-The 70 character folders are organized by **primary story group** under `characters/`. The Gym Gals and Kyouka family overlap through Luka, but Luka has one canonical card and script in `manhattan/gym/luka`. Pelagia's residents and diaspora remain distinct: leaving the island does not revoke someone's ancestry. Group placement is a browsing convention, **not** a claim that every group member knows everyone else's secrets. Use `CHARACTERS.md` for paths, `CROSSOVER_CANON.md` for continuity restrictions, and individual biographies for depth.
+The 73 character folders are organized by **primary story group** under `characters/`. The Gym Gals and Kyouka family overlap through Luka, but Luka has one canonical card and script in `manhattan/gym/luka`. Pelagia's residents and diaspora remain distinct: leaving the island does not revoke someone's ancestry. Group placement is a browsing convention, **not** a claim that every group member knows everyone else's secrets. Use `CHARACTERS.md` for paths, `CROSSOVER_CANON.md` for continuity restrictions, and individual biographies for depth.
 
 
 ## Size and height continuity
 
-Use [HEIGHT_REFERENCE.md](HEIGHT_REFERENCE.md) as the canonical source for all 70 character heights. Confirmed anima characters now all stand at least 8′0″ under the creator's height retcon, including Gym Gal Zuri at 8′1″ and Zirkala Tatanka at 8′2″. This does not automatically classify animal-themed heroes or dragonblood Zentreya as anima. Yamato's coils, Besterta-san's horns, and Apollo's multiple bodies need special treatment. Older approximate sizes in biographies are superseded where inconsistent.
+Use [HEIGHT_REFERENCE.md](HEIGHT_REFERENCE.md) as the canonical source for all 73 character heights. Confirmed anima characters now all stand at least 8′0″ under the creator's height retcon, including Gym Gal Zuri at 8′1″ and Zirkala Tatanka at 8′2″. This does not automatically classify animal-themed heroes or dragonblood Zentreya as anima. Yamato's coils, Besterta-san's horns, and Apollo's multiple bodies need special treatment. Older approximate sizes in biographies are superseded where inconsistent.
 
 
 ## Zirkala Tatanka — New bison-anima associate
@@ -140,3 +140,8 @@ Vicki owns and manages a car wash as a side business. She gave Lucoa, her roomma
 ## Port-district nightclub and racing garage (November 2026)
 
 The Pelagian port-district nightclub employs Vera Callahan, Seraphine Ash, **Poison** (fake-cop doorwoman and dancer) and **Juri Han** (dancer; Poison's lover and rival). **Greer Navarro** is an ordinary human crew chief and mechanic for Roux Caldera's racing team; she is not a Zentreya. Concept art for all four was imported from the creator's zips and now lives as each character's `reference.webp`.
+
+
+## Hilda, Wren Castellan and Juniper — December 2026 additions
+
+**Hilda** is {{user}}'s childhood friend, a tall gamer and outdoor adventurer who makes a sport of teasing him and keeps a long-running cooperative-game rivalry with Kara Yoric Denvers Kyouka/Supergirl; she moves in the wider Kyouka social circle but has no powers of her own and doesn't know Kara's Kryptonian secret. **Wren Castellan** returned after three years presumed dead, carrying a real but limited and not-fully-understood "ghostly" aspect; she cosplays as a Hex Maniac, watches over {{user}} from a careful distance, and is a shy, nervous admirer rather than any kind of threat — her condition is private, never weaponized, and not general knowledge. **Juniper** is a mononymous variety streamer under Palkia's Anima Collective; the missing surname is a lifelong, deliberate choice she has never explained even to herself, not an amnesia or mystery plot, and she and Palkia share an unnamed warmth alongside the ordinary mentor/employer relationship. None of the three changes any existing character's secret, and none of this is general public knowledge beyond the people each character's own file names.

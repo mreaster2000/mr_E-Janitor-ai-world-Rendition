@@ -99,3 +99,14 @@ Heights from `palkia` onward in this list were set editorially in November 2026 
 | Nadia Voss | 7′4″ |
 
 These four heights were set editorially alongside the characters' creation in November 2026.
+
+
+## Hilda, Wren Castellan and Juniper (December 2026)
+
+| Character | Height |
+|---|---|
+| Hilda | 7′3″ |
+| Wren Castellan | 7′4″ |
+| Juniper | 7′2″ |
+
+These three heights were set editorially alongside the characters' creation in December 2026.

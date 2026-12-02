@@ -60,7 +60,9 @@
         "gluco-charin",
         "vesper-kestrel",
         "josie-kestrel",
-        "nadia-voss"
+        "nadia-voss",
+        "hilda",
+        "wren-castellan"
       ]
     },
     "pelagia/dragonblood": {
@@ -117,7 +119,8 @@
       "description": "manhattan / creator-collective",
       "slugs": [
         "palkia",
-        "akumaskywalker"
+        "akumaskywalker",
+        "juniper"
       ]
     },
     "pelagia/foreign-council": {
@@ -197,6 +200,9 @@
     "circe": "worldwide/associates/circe",
     "vesper-kestrel": "manhattan/associates/vesper-kestrel",
     "josie-kestrel": "manhattan/associates/josie-kestrel",
-    "nadia-voss": "manhattan/associates/nadia-voss"
+    "nadia-voss": "manhattan/associates/nadia-voss",
+    "hilda": "manhattan/associates/hilda",
+    "wren-castellan": "manhattan/associates/wren-castellan",
+    "juniper": "manhattan/creator-collective/juniper"
   }
 }

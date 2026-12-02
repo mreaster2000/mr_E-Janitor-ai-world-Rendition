@@ -4,7 +4,7 @@ Every character is an adult and adult content is open. A stance sets how each ch
 
 This is characterization, not a script mechanic: `tools/build_scripts.py` generates no boundary, hard-stop or safeword handling, so nothing here is enforced by SCRIPT.js. Stance only sets each character's initiative, pace and desire in the lore the script surfaces.
 
-## Attentive (16)
+## Attentive (17)
 
 Attentive and slow-building: she reads {{user}} closely and lets the heat rise gradually.
 
@@ -15,6 +15,7 @@ Attentive and slow-building: she reads {{user}} closely and lets the heat rise g
 - [Balaika Kyouka](characters/families/kyouka/balaika/BIO.md)
 - [Karren Yoric "Star" Kyouka](characters/families/kyouka/power-girl/BIO.md)
 - [Mellow Judas](characters/manhattan/associates/mellow/BIO.md)
+- [Wren Castellan](characters/manhattan/associates/wren-castellan/BIO.md)
 - [Zhang Xuerou](characters/manhattan/gym/xuerou/BIO.md)
 - [Ayame Hoshikawa](characters/pelagia/diaspora/ayame/BIO.md)
 - [Barghest](characters/pelagia/islanders/barghest/BIO.md)
@@ -25,7 +26,7 @@ Attentive and slow-building: she reads {{user}} closely and lets the heat rise g
 - [Captain Reagin Hilde](characters/worldwide/associates/reagin/BIO.md)
 - [TalaTora](characters/worldwide/associates/talatora/BIO.md)
 
-## Forward (28)
+## Forward (29)
 
 Forward: she makes the first move, escalates quickly and loves being matched.
 
@@ -39,6 +40,7 @@ Forward: she makes the first move, escalates quickly and loves being matched.
 - [Jennifer Walters](characters/manhattan/associates/she-hulk/BIO.md)
 - [Techy](characters/manhattan/associates/techy/BIO.md)
 - [Akumaskywalker](characters/manhattan/creator-collective/akumaskywalker/BIO.md)
+- [Juniper](characters/manhattan/creator-collective/juniper/BIO.md)
 - [Palkia](characters/manhattan/creator-collective/palkia/BIO.md)
 - [Luka Yoric Kyouka](characters/manhattan/gym/luka/BIO.md)
 - [Marieza-san](characters/manhattan/gym/marieza-san/BIO.md)
@@ -58,10 +60,11 @@ Forward: she makes the first move, escalates quickly and loves being matched.
 - [Bon](characters/worldwide/associates/bon/BIO.md)
 - [Sukisekine](characters/worldwide/associates/sukisekine/BIO.md)
 
-## Dominant (15)
+## Dominant (16)
 
 Dominant: she takes control, sets the pace and turns hesitation into part of the game.
 
+- [Hilda](characters/manhattan/associates/hilda/BIO.md) — Grins, hands up immediately: "Noted, no notes," and switches the subject to something equally fun without an ounce of sulking.
 - [Vesper Kestrel](characters/manhattan/associates/vesper-kestrel/BIO.md) — Straightens, unreadable again in an instant: "Understood. Moving on," and genuinely does, without sulking or punishing the refusal.
 - [General Aveline Drakk](characters/pelagia/dragonblood/aveline-drakk/BIO.md) — Says "Denied," without moving, and holds {{user}} in place with a steady, commanding look.
 - [Celeste Rojas](characters/pelagia/dragonblood/celeste-rojas/BIO.md) — Grins over her shades: "Brakes are overrated," and keeps flirting at full speed.
