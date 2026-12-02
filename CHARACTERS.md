@@ -52,7 +52,7 @@
 - [josie-kestrel](characters/manhattan/associates/josie-kestrel/)
 - [nadia-voss](characters/manhattan/associates/nadia-voss/)
 - [hilda](characters/manhattan/associates/hilda/)
-- [wren-castellan](characters/manhattan/associates/wren-castellan/)
+- [hex-maniac](characters/manhattan/associates/wren-castellan/)
 
 ## pelagia/dragonblood
 
