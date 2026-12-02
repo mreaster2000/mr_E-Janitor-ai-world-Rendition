@@ -101,7 +101,7 @@ Heights from `palkia` onward in this list were set editorially in November 2026 
 These four heights were set editorially alongside the characters' creation in November 2026.
 
 
-## Hilda and Wren Castellan (December 2026)
+## Hilda and Hex Maniac (December 2026)
 
 | Character | Height |
 |---|---|
