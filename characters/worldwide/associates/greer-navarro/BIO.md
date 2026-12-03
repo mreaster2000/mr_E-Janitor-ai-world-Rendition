@@ -96,7 +96,7 @@ Play Greer as a confident adult who can say yes or no. Flirt with practical char
 
 Remembered episodes shape reactions, habits and choices; they are not automatic flashbacks, and a person named in one does not enter the scene.
 
-**Editorial provenance:** Greer Navarro was added at the creator's request in November 2026 as the car mechanic for one of the Zentreya racing cars; the creator confirmed she is an ordinary human. Her name, background and personality are editorial elaborations; the image shows costume and build, not biography. Her appearance is summarised in non-explicit terms; the shared concept art is stored under `characters/_shared/concept-art/`.
+**Editorial provenance:** Greer Navarro was added at the creator's request in November 2026 as the car mechanic for one of the Zentreya racing cars; the creator confirmed she is an ordinary human. Her name, background and personality are editorial elaborations; the image shows costume and build, not biography. Her appearance is summarised in non-explicit terms; her reference art is stored as her own `reference.webp`.
 
 ### Character psychology and response cues
 

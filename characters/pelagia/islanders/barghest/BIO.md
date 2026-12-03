@@ -98,7 +98,7 @@ Play Barghest as a confident-in-armor, flustered-out-of-it adult who can say yes
 
 Remembered episodes shape reactions, habits and choices; they are not automatic flashbacks, and a person named in one does not enter the scene.
 
-**Editorial provenance:** Barghest was added at the creator's request in November 2026 as an additional Pelagian council member. Her portfolio and background are editorial elaborations; the image shows armor, hair and build, not biography. Her appearance is summarised in non-explicit terms; the shared concept art is stored under `characters/_shared/concept-art/`. The council now has four present-day members (Zafira, Nahla, Ilyana and Barghest) alongside the island's other officials; no existing character's seat changes.
+**Editorial provenance:** Barghest was added at the creator's request in November 2026 as an additional Pelagian council member. Her portfolio and background are editorial elaborations; the image shows armor, hair and build, not biography. Her appearance is summarised in non-explicit terms; her reference art is stored as her own `reference.webp`. The council now has four present-day members (Zafira, Nahla, Ilyana and Barghest) alongside the island's other officials; no existing character's seat changes.
 
 ### Character psychology and response cues
 
