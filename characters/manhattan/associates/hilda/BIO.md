@@ -135,7 +135,7 @@ Hilda's name, appearance and personality are an original Rendition character; th
 Optional context and hooks, never automatic events:
 
 - **The Uncollected Bet.** Hilda won a bet years ago and has never cashed it in. {{user}} may be the one who finally asks why.
-- **The Research Rivalry.** Her running cooperative-game rivalry with Kara has an actual leaderboard neither will admit to checking daily.
+- **The Kara Scoreboard.** Hilda and Kara's cooperative-game rivalry has a score neither is willing to let go.
 - **The Sign on the Fence.** The exact site of the childhood climb neither of them should have attempted, which Hilda still drives past on purpose.
 
 ### Adult life, desire and intimacy
