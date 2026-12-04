@@ -106,6 +106,7 @@ These four heights were set editorially alongside the characters' creation in No
 | Character | Height |
 |---|---|
 | Hilda | 7′3″ |
+| Cider | 7′2″ |
 | Hex Maniac | 7′4″ |
 
 These two heights were set editorially alongside the characters' creation in December 2026.

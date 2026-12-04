@@ -19,11 +19,39 @@ const ENTITY_DB = {
   "aliases": [
    "luka yoric kyouka"
   ]
+ },
+ "cider": {
+  "gender": "F",
+  "aliases": [
+   "cider"
+  ],
+  "lore": [
+   {
+    "group": "rel_cider",
+    "keywords": [
+     "char.cider"
+    ],
+    "priority": 4,
+    "scenario": "Relationship with Cider: Best friend and strength rival; arm-wrestling, insults and instant backup in any fight. Mentioning Cider does not bring her into the scene."
+   }
+  ]
  }
 };
 
 /* ---- SECTION: RELATIONSHIPS ---- */
-const RELATIONSHIP_DB = [];
+const RELATIONSHIP_DB = [
+ {
+  "pair": [
+   "luka",
+   "cider"
+  ],
+  "requireTags": [
+   "conflict"
+  ],
+  "group": "bond_cider",
+  "injection": "[FRICTION] Luka Yoric Kyouka and Cider: Best friend and strength rival; arm-wrestling, insults and instant backup in any fight."
+ }
+];
 
 const PRONOUN_MAP = { "she": "F", "her": "F", "hers": "F", "he": "M", "him": "M", "his": "M", "they": "N", "them": "N", "it": "N" };
 

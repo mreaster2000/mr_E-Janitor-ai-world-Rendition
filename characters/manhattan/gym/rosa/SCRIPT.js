@@ -17,11 +17,39 @@ const ENTITY_DB = {
  "rosa": {
   "gender": "F",
   "aliases": []
+ },
+ "cider": {
+  "gender": "F",
+  "aliases": [
+   "cider"
+  ],
+  "lore": [
+   {
+    "group": "rel_cider",
+    "keywords": [
+     "char.cider"
+    ],
+    "priority": 4,
+    "scenario": "Relationship with Cider: Best friend and fellow noise problem; Rosa writes songs about her worst moments and notices when she goes quiet. Mentioning Cider does not bring her into the scene."
+   }
+  ]
  }
 };
 
 /* ---- SECTION: RELATIONSHIPS ---- */
-const RELATIONSHIP_DB = [];
+const RELATIONSHIP_DB = [
+ {
+  "pair": [
+   "rosa",
+   "cider"
+  ],
+  "requireTags": [
+   "affection"
+  ],
+  "group": "bond_cider",
+  "injection": "[BOND] Rosa and Cider: Best friend and fellow noise problem; Rosa writes songs about her worst moments and notices when she goes quiet."
+ }
+];
 
 const PRONOUN_MAP = { "she": "F", "her": "F", "hers": "F", "he": "M", "him": "M", "his": "M", "they": "N", "them": "N", "it": "N" };
 

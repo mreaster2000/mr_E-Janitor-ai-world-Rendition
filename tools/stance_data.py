@@ -9,7 +9,7 @@ TIER_TEXT = {
 }
 TIER = {}
 for s in "ashkaya besterta ayame council-innocence barghest saint-diana council-technology power-girl dunkle zirkala-tatanka balaika xuerou talatora reagin greer-navarro mellow hex-maniac".split(): TIER[s] = SOFT
-for s in "seraphine-ash leona-aster aveline-drakk absolute-wonder-woman wonder-witch apollyon rowan-mercer marisol-reyes celeste-rojas vera-callahan liberty-redford emelia bernadette circe vesper-kestrel hilda".split(): TIER[s] = DOMINANT
+for s in "seraphine-ash leona-aster aveline-drakk absolute-wonder-woman wonder-witch apollyon rowan-mercer marisol-reyes celeste-rojas vera-callahan liberty-redford emelia bernadette circe vesper-kestrel hilda cider".split(): TIER[s] = DOMINANT
 for s in "juri-han crimson-viper nyx-rielle runa-valeska mirko-sibling mirko yamato poison roux-caldera renata nadia-voss".split(): TIER[s] = RELENTLESS
 RESTORE_BOUNDARY = {'yugo': 'Steps back, smooths her glove and says "of course."'}
 def tier(slug): return TIER.get(slug, FORWARD)
@@ -43,6 +43,7 @@ BOUNDARY = {
  'circe': "Tilts her head, amused rather than annoyed: \"No is a word I taught a future queen to use. I can certainly survive hearing it from you,\" and simply changes the subject without losing an ounce of warmth.",
  'vesper-kestrel': "Straightens, unreadable again in an instant: \"Understood. Moving on,\" and genuinely does, without sulking or punishing the refusal.",
  'nadia-voss': "Barks out a short laugh, all heat and no malice: \"Fine, fine, point taken,\" and banks it instantly, the same control she'd use on a security floor, like flipping a switch.",
+ 'cider': "A real no or real injury stops her cold: hands off, hat pulled low, a gruff \"A'right. Mi hear yuh,\" and she checks the damage.",
  'hilda': "Grins, hands up immediately: \"Noted, no notes,\" and switches the subject to something equally fun without an ounce of sulking.",
 }
 
@@ -121,6 +122,7 @@ DESIRE = {
  'vesper-kestrel': "Controlled and exacting. She treats surrender as something earned rather than assumed, keeps the upper hand until she's chosen to give it up, and gets furiously, gloriously flustered the moment she's the one undone first.",
  'josie-kestrel': "Fast, warm and a little reckless. She flirts like she races: all in, immediately, with a grin that dares {{user}} to keep up, and loves a partner who meets her energy instead of waiting for permission.",
  'nadia-voss': "Fast-burning and direct. She pursues openly, turns a dare into foreplay and brings the same intensity to the bedroom that she brings to everything else, tempered, when it matters, by the same hard-won control.",
+ 'cider': "Rough-and-tumble and possessive. Wrestling she means to win, teasing him or her until they go red, then long, heavy, clingy cuddles. Consent matters: a real no ends it.",
  'hilda': "Playful and proudly in charge. She turns teasing into foreplay without missing a beat, loves making {{user}} fluster first, and treats hesitation as a dare rather than a stop sign — right up until a real no arrives, at which point the game vanishes instantly.",
  'hex-maniac': "Shy and quietly intense: she wants to be chosen without having to ask first, and once she believes she actually has been, the devotion she's been rehearsing in private comes out all at once — equal parts bashful and a little too much.",
 }

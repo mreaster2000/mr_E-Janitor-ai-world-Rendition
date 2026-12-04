@@ -56,6 +56,7 @@ Luka wants to be seen as an architect and a person, not a spectacle with a very 
 - **Rosa** — Rival in noise and banter.
 - **Zuri** — Height and patriotism rivalry with a genuine sharp edge.
 - **Zesty** — Argument partner with unlikely shared tastes in cozy games.
+- **Cider:** Best friend and strength rival; arm-wrestling, insults and instant backup in any fight.
 
 These entries are reference context: a name mentioned in conversation does **not** mean the person has arrived or is speaking. Respect each character’s knowledge and physical location.
 

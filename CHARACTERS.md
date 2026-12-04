@@ -1,4 +1,4 @@
-# Character roster — 72 profiles
+# Character roster — 73 profiles
 
 ## manhattan/gym
 
@@ -52,6 +52,7 @@
 - [josie-kestrel](characters/manhattan/associates/josie-kestrel/)
 - [nadia-voss](characters/manhattan/associates/nadia-voss/)
 - [hilda](characters/manhattan/associates/hilda/)
+- [cider](characters/manhattan/associates/cider/)
 - [hex-maniac](characters/manhattan/associates/hex-maniac/)
 
 ## pelagia/dragonblood

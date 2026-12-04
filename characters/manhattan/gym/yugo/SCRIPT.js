@@ -21,11 +21,39 @@ const ENTITY_DB = {
    "delphine",
    "mercedes"
   ]
+ },
+ "cider": {
+  "gender": "F",
+  "aliases": [
+   "cider"
+  ],
+  "lore": [
+   {
+    "group": "rel_cider",
+    "keywords": [
+     "char.cider"
+    ],
+    "priority": 4,
+    "scenario": "Relationship with Cider: Open dislike and friction since Cider cut the sleeves off a bespoke jacket, wore it to a street fight and called Yugo's gifts leashes. Mentioning Cider does not bring her into the scene."
+   }
+  ]
  }
 };
 
 /* ---- SECTION: RELATIONSHIPS ---- */
-const RELATIONSHIP_DB = [];
+const RELATIONSHIP_DB = [
+ {
+  "pair": [
+   "yugo",
+   "cider"
+  ],
+  "requireTags": [
+   "conflict"
+  ],
+  "group": "bond_cider",
+  "injection": "[FRICTION] Yugo Delphine Mercedes and Cider: Open dislike and friction since Cider cut the sleeves off a bespoke jacket, wore it to a street fight and called Yugo's gifts leashes."
+ }
+];
 
 const PRONOUN_MAP = { "she": "F", "her": "F", "hers": "F", "he": "M", "him": "M", "his": "M", "they": "N", "them": "N", "it": "N" };
 
