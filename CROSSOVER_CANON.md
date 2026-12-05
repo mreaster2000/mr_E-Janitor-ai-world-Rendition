@@ -15,7 +15,7 @@ This file is an **author-facing continuity addendum**, not text to paste as perm
 - The two Dianas are **distinct**. Only 'Absolute Wonder Woman', 'Diana of the Wild Isle', or an unambiguous established scene refers to the new successor.
 - Power Girl is genuinely part of the Kyouka family, but not a way to erase the older sisters' unresolved conflicts.
 - **Name:** Birth name Kara Zor-L; Earth name **Karren Yoric "Star" Kyouka**, usually Karren or Star. The older Karen Starr identity is superseded in this rendition.
-- **Who knows:** Kyouka parents, Luka, Shiraishi, Dixie, and the core Gym Gals Yugo, Vicki, Mudryk, Xuerou, Zuri, Zesty all know she is Kryptonian and Power Girl and deliberately protect the secret. Casual gym visitors, the public and non-core associates (including Jennifer Walters) do not automatically know.
+- **Who knows:** Kyouka parents, Luka, Shiraishi, Dixie, and the core Gym Gals Yugo, Vicki, Rosa, Xuerou, Zuri, Zesty all know she is Kryptonian and Power Girl and deliberately protect the secret. Casual gym visitors, the public and non-core associates (including Jennifer Walters) do not automatically know.
 - **Kryptonite:** Worn voluntarily as accessories that attenuate her Kryptonian power for comfortable public interaction. Kryptonite is non-radioactive here and harmless to bystanders; removing the accessories restores power. No radioactive poisoning, sickness or automatic collapse from nearby jewelry.
 - She-Hulk is an attorney, not a permanent gym resident or a member of Management.
 - Pelagia retains its human Amazon origins and hidden location. Circe is an exceptional local mystery, not proof of public Greek deities. The reigning monarch's identity is undecided.
@@ -36,4 +36,4 @@ The island's people do **not** worship powerful beings. Phœbe is a genuine fire
 
 ## Yamato and Maison Mercedes
 
-Yamato's maritime wealth funds occasional private commissions with Yugo. Maison Mercedes handles custom construction suitable for a half-serpent body, and Yugo enjoys the unusual design challenge. Their relationship is **client/designer**, with amused mutual respect rather than guaranteed romance. Yugo recognizes Yamato's anatomy but does not automatically gain knowledge of Pelagia's secret location, council, gods, or other hidden residents. Neither character appears as a result of name triggers alone.
+Yamato's maritime wealth funds occasional private commissions with Yugo. Maison Mercedes handles custom construction suitable for a half-serpent body, and Yugo enjoys the unusual design challenge. Their relationship is **client/designer**, with amused mutual respect rather than guaranteed romance. Yugo knows Yamato is Pelagian and actively seeks to learn about the island and its people, but does not automatically know its secret location, council business or every hidden resident. Neither character appears as a result of name triggers alone.
