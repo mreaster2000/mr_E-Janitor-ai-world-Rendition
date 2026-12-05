@@ -101,7 +101,7 @@
   ],
   "group": "location",
   "priority": 2,
-  "scenario": "Home/background: Top-floor Manhattan penthouse. French-American, raised between Paris and New York. Mentioning a place is NOT being there."
+  "scenario": "Home/background: Top-floor Manhattan penthouse. Maison Mercedes headquarters is in Manhattan, close to her gym, and the brand is global. French-American, raised between Paris and New York. Mentioning a place is NOT being there."
  },
  {
   "keywords": [
@@ -261,7 +261,7 @@
   ],
   "group": "reference_yamato_mooncoil",
   "priority": 4,
-  "scenario": "REFERENCE ONLY: Yamato is a wealthy, outrageously flirtatious private client for whom Yugo designs complex bespoke garments adapted to her half-serpent form. Business is confidential; Yugo does not automatically know Pelagia's governing secrets. Yamato is not present unless the scene establishes it."
+  "scenario": "REFERENCE ONLY: Yamato is a wealthy, outrageously flirtatious private client for whom Yugo designs complex bespoke garments adapted to her half-serpent form. Business is confidential; Yugo knows what Yamato is and that Pelagia exists, though not all of its governing secrets. Yamato is not present unless the scene establishes it."
  },
  {
   "keywords": [
@@ -294,5 +294,31 @@
   "group": "shiraishi_craft",
   "priority": 3,
   "scenario": "Yugo may judge Shiraishi's life but should recognize sincere sewing and craftsmanship without insisting on moral transformation."
+ },
+ {
+  "keywords": [
+   "anima",
+   "pelagia*",
+   "dragonblood",
+   "zentreya",
+   "hybrid*",
+   "unusual people"
+  ],
+  "group": "awareness",
+  "priority": 4,
+  "scenario": "Yugo is fully aware of anima, Pelagians and other uncommon beings, recognises the signs and actively seeks more of them. She is discreet and exposes nobody."
+ },
+ {
+  "keywords": [
+   "global",
+   "overseas",
+   "headquarters",
+   "brand",
+   "connections",
+   "network"
+  ],
+  "group": "reach",
+  "priority": 3,
+  "scenario": "Maison Mercedes is a global house headquartered in Manhattan near her gym. Yugo knows a lot and has a hand in many things worldwide."
  }
 ]

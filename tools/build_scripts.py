@@ -209,6 +209,7 @@ THREAD_KEYWORDS = {
     ('gluco-charin', 'The Off-Camera Table'): ["off camera", "off camera table"],
     ('akumaskywalker', 'No Cameras in the Fitting Room'): ["no cameras", "fitting room"],
     ('crimson-viper', 'The Fitting-Room Rule'): ["fitting room rule", "fitting room"],
+    ('yugo', 'The Search File'): ["search file", "recruit*", "looking for anima"],
     ('yugo', 'The Fitting Room Door'): ["fitting room door", "fitting room"],
     ('leona-aster', 'A Fitting for Two'): ["fitting for two"],
     ('bon', 'Wash Bay After Hours'): ["wash bay", "wash bay after hours"],

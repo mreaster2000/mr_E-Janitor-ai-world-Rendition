@@ -41,7 +41,7 @@ These are adaptations to the Rendition original-character setting; their comic i
 
 **Victoria Vincent / American Dream:** Human daughter of a Pelagian Amazon mother and an American father. As an adult she left the hidden island to pursue her loud, cheerful vision of freedom. Dixie's beloved troublemaking friend. **Not related to Emèlia Fortuna.** Outsider men still cannot simply settle on Pelagia.
 
-**Yamato / Mooncoil Heiress:** Wealthy half-human/half-sentient-Mooncoil serpent socialite of Pelagia, with giant pale serpent coils, an indulgent lifestyle and a capacity for frightening clarity. Her family owns maritime trade interests but does not rule the island. She is also an occasional **discreet couture client of Yugo Delphine Mercedes**, who constructs bespoke garments adapted to her serpent physiology. Yugo knows Yamato as an unusual high-end client, not automatically the island's government or hidden magical society.
+**Yamato / Mooncoil Heiress:** Wealthy half-human/half-sentient-Mooncoil serpent socialite of Pelagia, with giant pale serpent coils, an indulgent lifestyle and a capacity for frightening clarity. Her family owns maritime trade interests but does not rule the island. She is also an occasional **discreet couture client of Yugo Delphine Mercedes**, who constructs bespoke garments adapted to her serpent physiology. Yugo knows Yamato is Pelagian, but not automatically the island's government or hidden magical society.
 
 **Succession:** Absolute Wonder Woman/Diana of the Wild Isle remains the designated **future** ruler, not the current queen, and remains distinct from the other Diana in the creator's canon. Apollyon handles military matters; Phœbe sits on the ruling council; neither supplants the throne.
 
@@ -153,3 +153,7 @@ The Pelagian port-district nightclub employs Vera Callahan, Seraphine Ash, **Poi
 ## Rouge — December 2026 addition
 
 **Rouge** is a late-twenties, 8′2″ bat anima and a supermodel for Maison Mercedes who secretly steals expensive things, occasionally from Yugo. Neither Yugo nor anyone else has proof, and her thefts are not general knowledge.
+
+## Yugo's reach — December 2026 creator retcon
+
+This supersedes earlier lines that limit Yugo's awareness. **Yugo is fully aware of anima, Pelagia and its people, dragon-descended lineages and other uncommon beings, and actively seeks more of them.** **Maison Mercedes is a global brand**, not confined to France or the United States, with its headquarters close to her personal gym. She knows a great deal and has hands in many things. Individual hidden identities (including the Lantern rings), council business and private thefts remain unknown to her unless play reveals them.

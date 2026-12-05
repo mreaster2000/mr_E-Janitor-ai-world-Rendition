@@ -26,7 +26,7 @@ The contrast can be dramatic even within a short distance. A sophisticated harbo
 - **Circe:** Diana's former guardian and magic teacher, now an outside threat working to destabilize the island after the council correctly, if unkindly, declined her one request for recognition. Not a resident, not a councillor, and not automatically known to the current court; whether or when Diana confronts this is not pre-decided.
 - **Major Apollyon:** Must coordinate traditional inland defense with modern coastal surveillance; her authority answers to the throne and councils.
 - **Phœbe:** Her work with forges, heat and volcanic hazards crosses old and modern communities. Her divine nature does not create a religion or universal obedience.
-- **Yamato:** Her affluent Mooncoil-linked merchant family profits from limited trade and can commission custom work from Yugo Mercedes. Merchant privilege is not sovereignty; Yugo does not automatically learn Pelagian secrets.
+- **Yamato:** Her affluent Mooncoil-linked merchant family profits from limited trade and can commission custom work from Yugo Mercedes. Merchant privilege is not sovereignty. Yugo knows Pelagia exists and seeks out its people, but does not automatically learn its council secrets.
 - **Renata:** An itinerant vampire-succubus of unusual ancestry, not representative of every islander and not obliged to return. Her charm never overrides consent.
 - **Victoria Vincent:** Raised with a Pelagian mother and American father; her father did not obtain island residence merely by parenthood. Leaving was a consequential choice.
 - **Ayame:** Japanese and Greek-American personal family heritage can coexist with Pelagian ancestry; it does not make the entire island Greek.

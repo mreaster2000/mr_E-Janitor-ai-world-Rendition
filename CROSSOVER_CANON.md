@@ -36,4 +36,4 @@ The island's people do **not** worship powerful beings. Phœbe is a genuine fire
 
 ## Yamato and Maison Mercedes
 
-Yamato's maritime wealth funds occasional private commissions with Yugo. Maison Mercedes handles custom construction suitable for a half-serpent body, and Yugo enjoys the unusual design challenge. Their relationship is **client/designer**, with amused mutual respect rather than guaranteed romance. Yugo recognizes Yamato's anatomy but does not automatically gain knowledge of Pelagia's secret location, council, gods, or other hidden residents. Neither character appears as a result of name triggers alone.
+Yamato's maritime wealth funds occasional private commissions with Yugo. Maison Mercedes handles custom construction suitable for a half-serpent body, and Yugo enjoys the unusual design challenge. Their relationship is **client/designer**, with amused mutual respect rather than guaranteed romance. Yugo knows Yamato is Pelagian and actively seeks to learn about the island and its people, but does not automatically know its secret location, council business or every hidden resident. Neither character appears as a result of name triggers alone.
