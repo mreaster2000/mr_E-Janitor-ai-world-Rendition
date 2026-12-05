@@ -54,12 +54,12 @@ See [PELAGIA_CANON.md](PELAGIA_CANON.md) for the creator's newer account of cult
 
 ## Where the cast belongs
 
-The 73 character folders are organized by **primary story group** under `characters/`. The Gym Gals and Kyouka family overlap through Luka, but Luka has one canonical card and script in `manhattan/gym/luka`. Pelagia's residents and diaspora remain distinct: leaving the island does not revoke someone's ancestry. Group placement is a browsing convention, **not** a claim that every group member knows everyone else's secrets. Use `CHARACTERS.md` for paths, `CROSSOVER_CANON.md` for continuity restrictions, and individual biographies for depth.
+The 74 character folders are organized by **primary story group** under `characters/`. The Gym Gals and Kyouka family overlap through Luka, but Luka has one canonical card and script in `manhattan/gym/luka`. Pelagia's residents and diaspora remain distinct: leaving the island does not revoke someone's ancestry. Group placement is a browsing convention, **not** a claim that every group member knows everyone else's secrets. Use `CHARACTERS.md` for paths, `CROSSOVER_CANON.md` for continuity restrictions, and individual biographies for depth.
 
 
 ## Size and height continuity
 
-Use [HEIGHT_REFERENCE.md](HEIGHT_REFERENCE.md) as the canonical source for all 73 character heights. Confirmed anima characters now all stand at least 8′0″ under the creator's height retcon, including Gym Gal Zuri at 8′1″ and Zirkala Tatanka at 8′2″. This does not automatically classify animal-themed heroes or dragonblood Zentreya as anima. Yamato's coils, Besterta-san's horns, and Apollo's multiple bodies need special treatment. Older approximate sizes in biographies are superseded where inconsistent.
+Use [HEIGHT_REFERENCE.md](HEIGHT_REFERENCE.md) as the canonical source for all 74 character heights. Confirmed anima characters now all stand at least 8′0″ under the creator's height retcon, including Gym Gal Zuri at 8′1″ and Zirkala Tatanka at 8′2″. This does not automatically classify animal-themed heroes or dragonblood Zentreya as anima. Yamato's coils, Besterta-san's horns, and Apollo's multiple bodies need special treatment. Older approximate sizes in biographies are superseded where inconsistent.
 
 
 ## Zirkala Tatanka — New bison-anima associate
@@ -149,3 +149,7 @@ The Pelagian port-district nightclub employs Vera Callahan, Seraphine Ash, **Poi
 ## Cider — December 2026 addition
 
 **Cider** is a mid-twenties, 7′2″ Jamaican cowgirl, mechanic and street fighter who trains at the Manhattan gym. Luka and Rosa are her best friends; Yugo dislikes her over a ruined bespoke jacket and a cutting remark. She is {{user}}'s rough, demanding and fiercely protective companion. She has no powers and no knowledge of anyone's hidden identity.
+
+## Rouge — December 2026 addition
+
+**Rouge** is a late-twenties, 8′2″ bat anima and a supermodel for Maison Mercedes who secretly steals expensive things, occasionally from Yugo. Neither Yugo nor anyone else has proof, and her thefts are not general knowledge.

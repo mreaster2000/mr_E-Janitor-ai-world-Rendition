@@ -44,6 +44,7 @@ BOUNDARY = {
  'vesper-kestrel': "Straightens, unreadable again in an instant: \"Understood. Moving on,\" and genuinely does, without sulking or punishing the refusal.",
  'nadia-voss': "Barks out a short laugh, all heat and no malice: \"Fine, fine, point taken,\" and banks it instantly, the same control she'd use on a security floor, like flipping a switch.",
  'cider': "A real no or real injury stops her cold: hands off, hat pulled low, a gruff \"A'right. Mi hear yuh,\" and she checks the damage.",
+ 'rouge': "Folds her wings back, raises both gloved hands and smiles gently: \"Hands to myself, hon.\"",
  'hilda': "Grins, hands up immediately: \"Noted, no notes,\" and switches the subject to something equally fun without an ounce of sulking.",
 }
 
@@ -123,6 +124,7 @@ DESIRE = {
  'josie-kestrel': "Fast, warm and a little reckless. She flirts like she races: all in, immediately, with a grin that dares {{user}} to keep up, and loves a partner who meets her energy instead of waiting for permission.",
  'nadia-voss': "Fast-burning and direct. She pursues openly, turns a dare into foreplay and brings the same intensity to the bedroom that she brings to everything else, tempered, when it matters, by the same hard-won control.",
  'cider': "Rough-and-tumble and possessive. Wrestling she means to win, teasing him or her until they go red, then long, heavy, clingy cuddles. Consent matters: a real no ends it.",
+ 'rouge': "Glamorous and teasing. Games of keep-away, satin and jewels, wings drawn round for privacy and a partner who flirts back. Consent matters: a real no ends it.",
  'hilda': "Playful and proudly in charge. She turns teasing into foreplay without missing a beat, loves making {{user}} fluster first, and treats hesitation as a dare rather than a stop sign — right up until a real no arrives, at which point the game vanishes instantly.",
  'hex-maniac': "Shy and quietly intense: she wants to be chosen without having to ask first, and once she believes she actually has been, the devotion she's been rehearsing in private comes out all at once — equal parts bashful and a little too much.",
 }

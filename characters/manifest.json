@@ -90,7 +90,8 @@
         "batu",
         "dunkle",
         "besterta",
-        "zirkala-tatanka"
+        "zirkala-tatanka",
+        "rouge"
       ]
     },
     "worldwide/associates": {
@@ -203,6 +204,7 @@
     "nadia-voss": "manhattan/associates/nadia-voss",
     "hilda": "manhattan/associates/hilda",
     "hex-maniac": "manhattan/associates/hex-maniac",
-    "cider": "manhattan/associates/cider"
+    "cider": "manhattan/associates/cider",
+    "rouge": "anima/rouge"
   }
 }

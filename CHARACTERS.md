@@ -1,4 +1,4 @@
-# Character roster — 73 profiles
+# Character roster — 74 profiles
 
 ## manhattan/gym
 
@@ -77,6 +77,7 @@
 - [dunkle](characters/anima/dunkle/)
 - [besterta](characters/anima/besterta/)
 - [zirkala-tatanka](characters/anima/zirkala-tatanka/)
+- [rouge](characters/anima/rouge/)
 
 ## worldwide/associates
 

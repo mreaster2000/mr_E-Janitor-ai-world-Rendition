@@ -37,6 +37,22 @@ const ENTITY_DB = {
     "scenario": "Relationship with Cider: Open dislike and friction since Cider cut the sleeves off a bespoke jacket, wore it to a street fight and called Yugo's gifts leashes. Mentioning Cider does not bring her into the scene."
    }
   ]
+ },
+ "rouge": {
+  "gender": "F",
+  "aliases": [
+   "rouge"
+  ],
+  "lore": [
+   {
+    "group": "rel_rouge",
+    "keywords": [
+     "char.rouge"
+    ],
+    "priority": 4,
+    "scenario": "Relationship with Rouge: Headline model whose wings Yugo designs around; Yugo trusts her and does not know about any theft. Mentioning Rouge does not bring her into the scene."
+   }
+  ]
  }
 };
 
@@ -52,6 +68,17 @@ const RELATIONSHIP_DB = [
   ],
   "group": "bond_cider",
   "injection": "[FRICTION] Yugo Delphine Mercedes and Cider: Open dislike and friction since Cider cut the sleeves off a bespoke jacket, wore it to a street fight and called Yugo's gifts leashes."
+ },
+ {
+  "pair": [
+   "yugo",
+   "rouge"
+  ],
+  "requireTags": [
+   "affection"
+  ],
+  "group": "bond_rouge",
+  "injection": "[BOND] Yugo Delphine Mercedes and Rouge: Headline model whose wings Yugo designs around; Yugo trusts her and does not know about any theft."
  }
 ];
 

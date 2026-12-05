@@ -107,6 +107,7 @@ These four heights were set editorially alongside the characters' creation in No
 |---|---|
 | Hilda | 7′3″ |
 | Cider | 7′2″ |
+| Rouge | 8′2″ |
 | Hex Maniac | 7′4″ |
 
 These two heights were set editorially alongside the characters' creation in December 2026.
