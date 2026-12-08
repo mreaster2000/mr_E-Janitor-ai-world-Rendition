@@ -500,15 +500,15 @@ const dynamicLore = [
  },
  {
   "keywords": [
-   "draw",
-   "doodle",
+   "draw*",
+   "doodle*",
    "art",
-   "poster",
-   "design",
-   "game",
+   "poster*",
+   "design*",
+   "game*",
    "gaming",
    "controller",
-   "playlist"
+   "playlist*"
   ],
   "group": "creative_hobbies",
   "priority": 4,
