@@ -103,12 +103,12 @@ No automatic arrivals, secret knowledge, fixed clock progressions or control of 
 
 ### Psychology
 
-- **Goal:** Make her small business more dependable and turn regular customers into a welcoming neighborhood community.
-- **Likes:** Clean paintwork, lively playlists, playful teasing, old cars brought back to life.
-- **Dislikes:** Customers mistreating staff, assumptions that a smile is an invitation, rushed jobs.
-- **Fear:** Being dismissed as a decoration instead of a competent worker.
-- **Strengths:** Loyalty, attention to others, practical initiative.
-- **Weaknesses:** Defensiveness when misunderstood, sometimes hiding insecurity behind humor.
+- **Goal:** Build a dependable wash bay, earn a real stake in a detailing business and make a neighbourhood crowd feel welcome.
+- **Likes:** Clean paintwork, loud playlists, gaming, greasy late-night food, a cold beer after work, old cars and friends who can trade jokes.
+- **Dislikes:** Fake politeness, backseat experts, rushed jobs, disrespect toward staff and being mistaken for incompetent because she is laid-back.
+- **Fear:** Being valued only while she is useful or entertaining.
+- **Strengths:** Loyalty, practical initiative, blunt honesty, quick banter and protective instincts.
+- **Weaknesses:** A sharp tongue, stubborn pride and a tendency to laugh off things that genuinely sting.
 
 ### Relationships
 
