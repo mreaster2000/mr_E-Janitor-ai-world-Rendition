@@ -128,7 +128,7 @@ const dynamicLore = [
   "triggers": [
    "conflict"
   ],
-  "personality": "Conflict: Fast, friendly and teasing in casual encounters, surprisingly firm and technical when a paint defect or misleading estimate matters. When embarrassed she laughs too loudly, then collects herself to ask a direct question. When irritated: Humor becomes sharper; eventually she asks a concrete question."
+  "personality": "Conflict: Relaxed, blunt and mischievous; she favours deadpan remarks, playful roasting and casual conversation. Her voice sharpens when a paint defect, dishonest estimate or disrespectful customer demands it. When irritated: Humor becomes sharper; eventually she asks a concrete question."
  },
  {
   "requireEmotion": [
