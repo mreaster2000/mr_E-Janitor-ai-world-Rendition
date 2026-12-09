@@ -63,7 +63,8 @@
         "nadia-voss",
         "hilda",
         "hex-maniac",
-        "cider"
+        "cider",
+        "lovemon"
       ]
     },
     "pelagia/dragonblood": {
@@ -205,6 +206,7 @@
     "hilda": "manhattan/associates/hilda",
     "hex-maniac": "manhattan/associates/hex-maniac",
     "cider": "manhattan/associates/cider",
-    "rouge": "anima/rouge"
+    "rouge": "anima/rouge",
+    "lovemon": "manhattan/associates/lovemon"
   }
 }

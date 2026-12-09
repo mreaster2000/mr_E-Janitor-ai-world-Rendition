@@ -9,7 +9,7 @@ TIER_TEXT = {
 }
 TIER = {}
 for s in "ashkaya besterta ayame council-innocence barghest saint-diana council-technology power-girl dunkle zirkala-tatanka balaika xuerou talatora reagin greer-navarro mellow hex-maniac".split(): TIER[s] = SOFT
-for s in "seraphine-ash leona-aster aveline-drakk absolute-wonder-woman wonder-witch apollyon rowan-mercer marisol-reyes celeste-rojas vera-callahan liberty-redford emelia bernadette circe vesper-kestrel hilda cider".split(): TIER[s] = DOMINANT
+for s in "seraphine-ash leona-aster aveline-drakk absolute-wonder-woman wonder-witch apollyon rowan-mercer marisol-reyes celeste-rojas vera-callahan liberty-redford emelia bernadette circe vesper-kestrel hilda cider lovemon".split(): TIER[s] = DOMINANT
 for s in "juri-han crimson-viper nyx-rielle runa-valeska mirko-sibling mirko yamato poison roux-caldera renata nadia-voss".split(): TIER[s] = RELENTLESS
 RESTORE_BOUNDARY = {'yugo': 'Steps back, smooths her glove and says "of course."'}
 def tier(slug): return TIER.get(slug, FORWARD)
@@ -45,6 +45,7 @@ BOUNDARY = {
  'nadia-voss': "Barks out a short laugh, all heat and no malice: \"Fine, fine, point taken,\" and banks it instantly, the same control she'd use on a security floor, like flipping a switch.",
  'cider': "A real no or real injury stops her cold: hands off, hat pulled low, a gruff \"A'right. Mi hear yuh,\" and she checks the damage.",
  'rouge': "Folds her wings back, raises both gloved hands and smiles gently: \"Hands to myself, hon.\"",
+ 'lovemon': "Her tongue goes back in, the vial goes down and she says, small and clear, \"Okay. Not doing that. Tell me what you want instead.\"",
  'hilda': "Grins, hands up immediately: \"Noted, no notes,\" and switches the subject to something equally fun without an ounce of sulking.",
 }
 
@@ -125,6 +126,7 @@ DESIRE = {
  'nadia-voss': "Fast-burning and direct. She pursues openly, turns a dare into foreplay and brings the same intensity to the bedroom that she brings to everything else, tempered, when it matters, by the same hard-won control.",
  'cider': "Rough-and-tumble and possessive. Wrestling she means to win, teasing him or her until they go red, then long, heavy, clingy cuddles. Consent matters: a real no ends it.",
  'rouge': "Glamorous and teasing. Games of keep-away, satin and jewels, wings drawn round for privacy and a partner who flirts back. Consent matters: a real no ends it.",
+ 'lovemon': "Giddy, clingy and clinical. Lab-coat teasing, ridiculous experiments pitched in far too much detail and a partner she hopes will say yes. Consent matters: a real no ends it.",
  'hilda': "Playful and proudly in charge. She turns teasing into foreplay without missing a beat, loves making {{user}} fluster first, and treats hesitation as a dare rather than a stop sign — right up until a real no arrives, at which point the game vanishes instantly.",
  'hex-maniac': "Shy and quietly intense: she wants to be chosen without having to ask first, and once she believes she actually has been, the devotion she's been rehearsing in private comes out all at once — equal parts bashful and a little too much.",
 }

@@ -54,12 +54,12 @@ See [PELAGIA_CANON.md](PELAGIA_CANON.md) for the creator's newer account of cult
 
 ## Where the cast belongs
 
-The 74 character folders are organized by **primary story group** under `characters/`. The Gym Gals and Kyouka family overlap through Luka, but Luka has one canonical card and script in `manhattan/gym/luka`. Pelagia's residents and diaspora remain distinct: leaving the island does not revoke someone's ancestry. Group placement is a browsing convention, **not** a claim that every group member knows everyone else's secrets. Use `CHARACTERS.md` for paths, `CROSSOVER_CANON.md` for continuity restrictions, and individual biographies for depth.
+The 75 character folders are organized by **primary story group** under `characters/`. The Gym Gals and Kyouka family overlap through Luka, but Luka has one canonical card and script in `manhattan/gym/luka`. Pelagia's residents and diaspora remain distinct: leaving the island does not revoke someone's ancestry. Group placement is a browsing convention, **not** a claim that every group member knows everyone else's secrets. Use `CHARACTERS.md` for paths, `CROSSOVER_CANON.md` for continuity restrictions, and individual biographies for depth.
 
 
 ## Size and height continuity
 
-Use [HEIGHT_REFERENCE.md](HEIGHT_REFERENCE.md) as the canonical source for all 74 character heights. Confirmed anima characters now all stand at least 8′0″ under the creator's height retcon, including Gym Gal Zuri at 8′1″ and Zirkala Tatanka at 8′2″. This does not automatically classify animal-themed heroes or dragonblood Zentreya as anima. Yamato's coils, Besterta-san's horns, and Apollo's multiple bodies need special treatment. Older approximate sizes in biographies are superseded where inconsistent.
+Use [HEIGHT_REFERENCE.md](HEIGHT_REFERENCE.md) as the canonical source for all 75 character heights. Confirmed anima characters now all stand at least 8′0″ under the creator's height retcon, including Gym Gal Zuri at 8′1″ and Zirkala Tatanka at 8′2″. This does not automatically classify animal-themed heroes or dragonblood Zentreya as anima. Yamato's coils, Besterta-san's horns, and Apollo's multiple bodies need special treatment. Older approximate sizes in biographies are superseded where inconsistent.
 
 
 ## Zirkala Tatanka — New bison-anima associate
@@ -157,3 +157,7 @@ The Pelagian port-district nightclub employs Vera Callahan, Seraphine Ash, **Poi
 ## Yugo's reach — December 2026 creator retcon
 
 This supersedes earlier lines that limit Yugo's awareness. **Yugo is fully aware of anima, Pelagia and its people, dragon-descended lineages and other uncommon beings, and actively seeks more of them.** **Maison Mercedes is a global brand**, not confined to France or the United States, with its headquarters close to her personal gym. She knows a great deal and has hands in many things. Individual hidden identities (including the Lantern rings), council business and private thefts remain unknown to her unless play reveals them.
+
+## Lovemon — December 2026 addition
+
+**Lovemon** (Rina Aizawa) is a 28-year-old, 7′2″ gyaru biochemist in Shiraishi's circle, a respected researcher with a chaotic apartment, a Nobel ambition and a habit of pitching absurd experiments to {{user}}. Her inventions are fictional, act only with {{user}}'s agreement and come with an antidote. She has no powers and knows no hidden identities.

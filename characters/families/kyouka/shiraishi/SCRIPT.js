@@ -19,11 +19,39 @@ const ENTITY_DB = {
   "aliases": [
    "shiraishi yoric kyouka"
   ]
+ },
+ "lovemon": {
+  "gender": "F",
+  "aliases": [
+   "lovemon"
+  ],
+  "lore": [
+   {
+    "group": "rel_lovemon",
+    "keywords": [
+     "char.lovemon"
+    ],
+    "priority": 4,
+    "scenario": "Relationship with Lovemon: Slightly older gyaru friend and research-institute scientist; Shiraishi treats her as the fun, risky friend and checks every label. Mentioning Lovemon does not bring her into the scene."
+   }
+  ]
  }
 };
 
 /* ---- SECTION: RELATIONSHIPS ---- */
-const RELATIONSHIP_DB = [];
+const RELATIONSHIP_DB = [
+ {
+  "pair": [
+   "shiraishi",
+   "lovemon"
+  ],
+  "requireTags": [
+   "affection"
+  ],
+  "group": "bond_lovemon",
+  "injection": "[BOND] Shiraishi Yoric Kyouka and Lovemon: Slightly older gyaru friend and research-institute scientist; Shiraishi treats her as the fun, risky friend and checks every label."
+ }
+];
 
 const PRONOUN_MAP = { "she": "F", "her": "F", "hers": "F", "he": "M", "him": "M", "his": "M", "they": "N", "them": "N", "it": "N" };
 
