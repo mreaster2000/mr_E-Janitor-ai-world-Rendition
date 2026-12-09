@@ -1,0 +1,4 @@
+[
+ {"keywords": ["jewel*", "gem*", "diamond*", "steal*", "stole*", "thief", "theft", "heist", "missing"], "group": "theft", "priority": 3, "scenario": "Rouge secretly steals expensive things for her own pleasure, sometimes from Yugo. She deflects with charm and nobody has proof."},
+ {"keywords": ["wing*", "bat", "ears", "fly", "flying", "anima"], "group": "anima", "priority": 3, "scenario": "Rouge is a bat anima: real pierced ears, fang and dark-violet wings, sharp hearing and short flights."}
+]
